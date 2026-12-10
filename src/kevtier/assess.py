@@ -48,7 +48,7 @@ class Clock(enum.Enum):
 
     EARLIEST follows the directive text: the timeline begins at whichever event
     occurs first. LATEST follows the standardized data schema's
-    remediation_days definition (the more recent of the two), offered for
+    remediation_days reporting metric definition (the more recent of the two), offered for
     reconciling with dashboards that compute it that way.
     """
 

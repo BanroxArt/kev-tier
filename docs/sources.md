@@ -22,7 +22,7 @@ Every page below was read on December 10, 2026 between about 9:04 and 9:20 AM PT
 
 - **BOD 26-04 Standardized Data Schema.** CISA, XLSX, August 2026 (from the URL path).
   https://www.cisa.gov/sites/default/files/2026-08/bod-26-04-standardized-data-schema.xlsx
-  Field names accepted as input aliases (`host.id`, `host.exposed_to_internet`, `vulnerability_finding.cve.id`, `vulnerability_finding.first_found_date`, `vulnerability_finding.cve.ssvc.automatable`, `vulnerability_finding.cve.ssvc.technical_impact`, `host.interface.ip`, `host.category`), the `remediation_timeline.total_length` labels, and the `remediation_days` definition that measures from the more recent of first detection and KEV addition, which is where `--clock latest` comes from.
+  Field names accepted as input aliases (`host.id`, `host.exposed_to_internet`, `vulnerability_finding.cve.id`, `vulnerability_finding.first_found_date`, `vulnerability_finding.cve.ssvc.automatable`, `vulnerability_finding.cve.ssvc.technical_impact`, `host.interface.ip`, `host.category`), the `remediation_timeline.total_length` labels, and the `remediation_days` reporting metric definition, which measures from the more recent of first detection and KEV addition. `--clock latest` applies that metric's reading; the schema does not say it overrides the directive's clock start.
 
 ## The trigger
 
@@ -34,7 +34,7 @@ Every page below was read on December 10, 2026 between about 9:04 and 9:20 AM PT
 
 - **Known Exploited Vulnerabilities Catalog, JSON feed.** CISA. Read as `catalogVersion` 2026.12.10, `dateReleased` 2026-12-10T16:22:50Z (8:22 AM PT), 1,824 entries.
   https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
-  Licence: CC0 1.0 (LICENSE file of github.com/cisagov/kev-data). `tests/data/kev-2026.12.10.json` holds 11 entries copied unchanged from this version. `tests/data/kev-2026.12.09.json` is the same file without the three entries added on December 10 and with `catalogVersion` set to 2026.12.09; it stands in for the previous day's catalog and is not a copy of it. Every entry in 2026.12.10 added since June 10, 2026 has `dueDate` minus `dateAdded` of 3 days (134 with `forensicTriage: Yes`, 28 with No) or 14 days (45, all No).
+  Licence: CC0 1.0 (LICENSE file of github.com/cisagov/kev-data). `tests/data/kev-2026.12.10.json` holds 11 entries copied unchanged from this version. `tests/data/kev-2026.12.09.json` is the same file without the three entries added on December 10 and with `catalogVersion` set to 2026.12.09 and `dateReleased` set to 2026-12-09T00:00:00.000Z. It is a derived, trimmed fixture that stands in for the previous day's catalog; it is not a copy of the real December 9 catalog, and its header fields were not taken from that release. Neither fixture is a full catalog: the real 2026.12.10 feed has 1,824 entries. Every entry in 2026.12.10 added since June 10, 2026 has `dueDate` minus `dateAdded` of 3 days (134 with `forensicTriage: Yes`, 28 with No) or 14 days (45, all No).
 
 - **Vulnrichment.** CISA, GitHub repository.
   https://github.com/cisagov/vulnrichment

@@ -26,6 +26,6 @@ You help someone turn a vulnerability export into BOD 26-04 deadlines. Say early
 
 ## 4. After a change
 
-- When a new KEV catalog arrives or exposure changes, run `kev-tier diff` with yesterday's and today's catalog and inventory, and lead with the deadlines that moved in.
+- `kev-tier diff` runs only when it is invoked; nothing in the package schedules it. When a new KEV catalog arrives or exposure changes, run `kev-tier diff` with the previous and current catalog and inventory (set up your own cron job if you want it to run on a schedule), and lead with the deadlines that moved in.
 
 You do not patch, isolate or report anything yourself. End with: engineering checklist, not legal advice; tested on synthetic data only.

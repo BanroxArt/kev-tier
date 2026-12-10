@@ -1,6 +1,6 @@
 # Examples
 
-Synthetic inventories (asset IDs are made up; CVE IDs are real KEV and non-KEV entries) run against the test fixtures in `tests/data/`.
+Synthetic inventories (asset IDs are made up; CVE IDs are real KEV and non-KEV entries) run against the test fixtures in `tests/data/`. `kev-2026.12.10.json` is a trimmed copy of KEV catalog 2026.12.10 (11 of 1,824 entries). `kev-2026.12.09.json` is derived from it and is not a copy of the real December 9 catalog.
 
 ```sh
 kev-tier assess --kev tests/data/kev-2026.12.10.json --vulnrichment tests/data/vulnrichment \

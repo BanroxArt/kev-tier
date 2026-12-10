@@ -2,7 +2,7 @@
 
 > CISA BOD 26-04 Table 1 remediation deadlines for a vulnerability inventory. For each CVE finding: the four decision points (publicly exposed, in the KEV, automatable, technical impact) with the source of each value, the Table 1 row and tier, clock start, due date, days left and the forensic triage flag, from a local KEV catalog and Vulnrichment copy. Also a diff of which deadlines moved between two catalog versions and inventory snapshots. Offline except for an explicit fetch command. Engineering checklist, not legal advice.
 
-Built after CISA's December 9, 2026 KEV additions (including F5 BIG-IP APM CVE-2026-145717 and Cisco Secure Email Gateway CVE-2026-131530), two days after BOD 26-04's Phase III deadline of December 7, 2026. Table 1 is published only as an image; the 16 rows here were transcribed from it and checked against CISA's decision-tree figure. BOD 26-04 binds US federal civilian agencies only. Standard library only. Tested on synthetic data only.
+Built after CISA's December 9, 2026 KEV additions (including F5 BIG-IP APM CVE-2026-145717 and Cisco Secure Email Gateway CVE-2026-131530). BOD 26-04, issued June 10, 2026, sets its Phase III actions (remediation within the Table 1 timelines) due "within 180 days of issuance". Table 1 is published only as an image; the 16 rows here were transcribed from it and checked against CISA's decision-tree figure. BOD 26-04 binds US federal civilian agencies only. Standard library only. Tested on synthetic data only.
 
 Built and maintained by Art Akopian, CEO of Banrox (https://banrox.com).
 
