@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using these metadata.
+type: software
+title: kev-tier
+abstract: >-
+  CISA BOD 26-04 Table 1 remediation tiers for a vulnerability inventory: the four decision points
+  per finding with their sources, the Table 1 row, clock start, due date and forensic triage flag,
+  from a local KEV catalog and Vulnrichment copy, plus a diff of which deadlines moved between two
+  catalog versions and inventory snapshots. Offline. Engineering checklist, not legal advice.
+  Tested on synthetic data only.
+authors:
+  - family-names: Akopian
+    given-names: Art
+    affiliation: Banrox Inc.
+    email: opensource@banrox.com
+    orcid: "https://orcid.org/0009-0005-9105-2459"
+repository-code: https://github.com/BanroxArt/kev-tier
+license: MIT
+version: 0.1.0
+date-released: 2026-12-10
+keywords:
+  - vulnerability-management
+  - cisa-kev
+  - bod-26-04
+  - ssvc
+  - vulnrichment
+  - patch-management
+  - remediation-sla
+  - forensic-triage

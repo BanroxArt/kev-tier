@@ -1,0 +1,30 @@
+# kev-tier
+
+> CISA BOD 26-04 Table 1 remediation deadlines for a vulnerability inventory. For each CVE finding: the four decision points (publicly exposed, in the KEV, automatable, technical impact) with the source of each value, the Table 1 row and tier, clock start, due date, days left and the forensic triage flag, from a local KEV catalog and Vulnrichment copy. Also a diff of which deadlines moved between two catalog versions and inventory snapshots. Offline except for an explicit fetch command. Engineering checklist, not legal advice.
+
+Built after CISA's December 9, 2026 KEV additions (including F5 BIG-IP APM CVE-2026-145717 and Cisco Secure Email Gateway CVE-2026-131530), two days after BOD 26-04's Phase III deadline of December 7, 2026. Table 1 is published only as an image; the 16 rows here were transcribed from it and checked against CISA's decision-tree figure. BOD 26-04 binds US federal civilian agencies only. Standard library only. Tested on synthetic data only.
+
+Built and maintained by Art Akopian, CEO of Banrox (https://banrox.com).
+
+## Docs
+
+- [README.md](https://github.com/BanroxArt/kev-tier/blob/main/README.md): Table 1, inputs, decision-point sources, unknown policies, clock, flags, limits.
+- [docs/sources.md](https://github.com/BanroxArt/kev-tier/blob/main/docs/sources.md): Primary sources, access dates, data licences.
+- [SKILL.md](https://github.com/BanroxArt/kev-tier/blob/main/SKILL.md): Agent skill for turning findings into BOD 26-04 deadlines.
+
+## Source
+
+- [table.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/table.py): The 16 Table 1 rows and tiers.
+- [assess.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/assess.py): Decision points with provenance, unknown policies, clock and due dates.
+- [inventory.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/inventory.py): CSV and JSON Lines input, schema aliases, merging and rejections.
+- [kev.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/kev.py): KEV catalog loader.
+- [vulnrichment.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/vulnrichment.py): CISA-ADP SSVC values from CVE records.
+- [diff.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/diff.py): Deadline changes between two runs.
+- [triage.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/triage.py): Forensic triage steps, paraphrased.
+- [fetch.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/fetch.py): The only network code.
+- [sources.py](https://github.com/BanroxArt/kev-tier/blob/main/src/kevtier/sources.py): Exact quotes and source URLs.
+
+## Optional
+
+- [examples/](https://github.com/BanroxArt/kev-tier/tree/main/examples): Synthetic inventory and sample assess and diff output.
+- [CHANGELOG](https://github.com/BanroxArt/kev-tier/blob/main/CHANGELOG.md): Notable changes.
